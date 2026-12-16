@@ -47,7 +47,7 @@
 
 
 
-<img width="1072" height="1072" alt="ayanokoji-dev-circular" src="https://github.com/user-attachments/assets/74c8fc0f-5b42-4ecc-9b4e-26ebf61799a8" />
+
 
 
 
