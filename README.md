@@ -32,6 +32,18 @@
   <img height="170" src="https://streak-stats.demolab.com?user=Alejandrojr915&theme=radical&hide_border=true&locale=es" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandrojr915&layout=compact&theme=radical&hide_border=true&locale=es" alt="Lenguajes más usados" />
+</p>
+
+### Actividad
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alejandrojr915/Alejandrojr915/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alejandrojr915/Alejandrojr915/output/github-snake.svg" />
+    <img alt="Animación de serpiente de contribuciones" src="https://raw.githubusercontent.com/Alejandrojr915/Alejandrojr915/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 
 
