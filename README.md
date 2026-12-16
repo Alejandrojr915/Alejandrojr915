@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/github/followers/Alejandrojr915?label=Seguidores&style=for-the-badge&color=0EA5E9" alt="Seguidores" />
 </p>
 
-<img align="right" src="https://github.com/user-attachments/assets/d8027f89-db2a-40f5-ae1f-8cfb8b2213fb" alt="Alejandro Dev Anime" width="230" />
+<img align="right" src="https://github.com/user-attachments/assets/d8027f89-db2a-40f5-ae1f-8cfb8b2213fb" alt="Alejandro Dev Anime" width="27%" />
 
 ### Sobre mí
 - 🎓 Estudiante y desarrollador enfocado en **Backend y desarrollo web**
