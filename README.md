@@ -14,10 +14,14 @@
 <img align="right" src="https://github.com/user-attachments/assets/d8027f89-db2a-40f5-ae1f-8cfb8b2213fb" alt="Alejandro Dev Anime" width="27%" />
 
 ### Sobre mí
-- 🎓 Estudiante y desarrollador enfocado en **Backend y desarrollo web**
-- 💻 Construyendo APIs, lógica de negocio y bases de datos con **C# / .NET**
-- 🌱 Mejorando en arquitectura limpia, autenticación **JWT** y flujo con **Git**
-- 🎧 Amante del anime, la música mientras programo y el fútbol
+`Formación` Estudiante de **Lic. en Sistemas Computacionales**  
+`Enfoque` Desarrollo **Backend y Web** con C#, .NET y SQL Server  
+`Práctica` APIs REST, arquitectura limpia, autenticación **JWT** y Git  
+`Intereses` Anime, videojuegos y programar con música de fondo
+
+
+
+
 
 <br clear="right"/>
 
