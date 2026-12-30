@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;C%C3%B3digo%2C+caf%C3%A9+y+anime+por+las+noches+%E2%9C%A8;Construyendo+APIs+con+.NET+y+SQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F43F5E¢er=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;C%C3%B3digo%2C+caf%C3%A9+y+anime+por+las+noches+%E2%9C%A8;Construyendo+APIs+con+.NET+y+SQL" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -19,10 +19,6 @@
 `Práctica` APIs REST, arquitectura limpia, autenticación **JWT** y Git  
 `Intereses` Anime, videojuegos y programar con música de fondo
 
-
-
-
-
 <br clear="right"/>
 
 ### Stack y Herramientas
@@ -32,12 +28,12 @@
 
 ### Estadísticas de GitHub
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alejandrojr915&show_icons=true&theme=radical&hide_border=true&locale=es" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Alejandrojr915&theme=radical&hide_border=true&locale=es" />
+  <img height="180" src="./profile-summary-card-output/radical/3-stats.svg" alt="Estadísticas de GitHub de Alejandro" />
+  <img height="180" src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Lenguajes más usados por commits" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandrojr915&layout=compact&theme=radical&hide_border=true&locale=es" alt="Lenguajes más usados" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Alejandrojr915&theme=radical&hide_border=true&locale=es" alt="Racha de contribuciones de Alejandro" />
 </p>
 
 ### Actividad
