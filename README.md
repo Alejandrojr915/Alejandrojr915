@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F43F5E¢er=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+%F0%9F%91%8B;C%C3%B3digo%2C+caf%C3%A9+y+anime+por+las+noches+%E2%9C%A8;Construyendo+APIs+con+.NET+y+SQL" alt="Typing SVG" />
+  <img src="./typing.svg" alt="Alejandro Backend Dev" />
 </p>
 
 <p align="center">
@@ -14,11 +14,10 @@
 <img align="right" src="https://github.com/user-attachments/assets/d8027f89-db2a-40f5-ae1f-8cfb8b2213fb" alt="Alejandro Dev Anime" width="27%" />
 
 ### Sobre mí
-`Formación` Estudiante de **Lic. en Sistemas Computacionales**  
-`Enfoque` Desarrollo **Backend y Web** con C#, .NET y SQL Server  
-`Práctica` APIs REST, arquitectura limpia, autenticación **JWT** y Git  
-`Intereses` Anime, videojuegos y programar con música de fondo
-
+`Formación` Estudiante de **Lic. en Sistemas Computacionales** creando software real  
+`Actual` Desarrollando **Kronex**, plataforma SaaS con **.NET**, **SQL Server** y **Azure**  
+`Enfoque` APIs REST, arquitectura limpia, **JWT**, asistentes con **IA** y flujo con PRs en Git  
+`Intereses` Anime, videojuegos, buena música de fondo y commits de madrugada 🎧
 <br clear="right"/>
 
 ### Stack y Herramientas
