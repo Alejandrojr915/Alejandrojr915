@@ -1,22 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 50" width="600" height="50">
-  <path id="path0" d="m0,25 h0">
-    <animate id="d0" attributeName="d" begin="0s;d2.end" dur="4s" fill="remove" values="m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0" keyTimes="0;0.45;0.85;1" />
-  </path>
-  <text font-family="Fira Code, Consolas, monospace" fill="#F43F5E" font-size="22" font-weight="600" dominant-baseline="middle" text-anchor="middle">
-    <textPath startOffset="50%">Bienvenido a mi perfil 👋</textPath>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 50" width="650" height="50">
+  <style>
+    .line {
+      font-family: 'Fira Code', Consolas, 'Courier New', monospace;
+      font-size: 22px;
+      font-weight: 600;
+      fill: #F43F5E;
+      text-anchor: middle;
+      dominant-baseline: middle;
+    }
+    .clip-rect {
+      transform-origin: 0px 0px;
+    }
+    .r1 { animation: reveal1 12s infinite; }
+    .r2 { animation: reveal2 12s infinite; }
+    .r3 { animation: reveal3 12s infinite; }
 
-  <path id="path1" d="m0,25 h0">
-    <animate id="d1" attributeName="d" begin="d0.end" dur="4.5s" fill="remove" values="m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0" keyTimes="0;0.45;0.85;1" />
-  </path>
-  <text font-family="Fira Code, Consolas, monospace" fill="#F43F5E" font-size="22" font-weight="600" dominant-baseline="middle" text-anchor="middle">
-    <textPath startOffset="50%">Código, café y anime por las noches ✨</textPath>
-  </text>
+    @keyframes reveal1 {
+      0%        { transform: scaleX(0); }
+      14%, 27%  { transform: scaleX(1); }
+      33%, 100% { transform: scaleX(0); }
+    }
+    @keyframes reveal2 {
+      0%, 33%   { transform: scaleX(0); }
+      47%, 60%  { transform: scaleX(1); }
+      66%, 100% { transform: scaleX(0); }
+    }
+    @keyframes reveal3 {
+      0%, 66%   { transform: scaleX(0); }
+      80%, 93%  { transform: scaleX(1); }
+      100%      { transform: scaleX(0); }
+    }
+  </style>
 
-  <path id="path2" d="m0,25 h0">
-    <animate id="d2" attributeName="d" begin="d1.end" dur="4s" fill="remove" values="m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0" keyTimes="0;0.45;0.85;1" />
-  </path>
-  <text font-family="Fira Code, Consolas, monospace" fill="#F43F5E" font-size="22" font-weight="600" dominant-baseline="middle" text-anchor="middle">
-    <textPath startOffset="50%">Construyendo APIs con .NET y SQL</textPath>
-  </text>
+  <defs>
+    <clipPath id="clip1"><rect class="clip-rect r1" x="0" y="0" width="650" height="50" /></clipPath>
+    <clipPath id="clip2"><rect class="clip-rect r2" x="0" y="0" width="650" height="50" /></clipPath>
+    <clipPath id="clip3"><rect class="clip-rect r3" x="0" y="0" width="650" height="50" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip1)">
+    <text class="line" x="325" y="26">Backend Dev · C#, .NET, SQL &amp; Azure</text>
+  </g>
+  <g clip-path="url(#clip2)">
+    <text class="line" x="325" y="26">Creando Kronex (kronexgo.app) paso a paso</text>
+  </g>
+  <g clip-path="url(#clip3)">
+    <text class="line" x="325" y="26">Commits de madrugada, IA y buen anime 🎧</text>
+  </g>
 </svg>
